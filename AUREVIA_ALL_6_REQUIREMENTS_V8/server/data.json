@@ -1,0 +1,121 @@
+{
+  "recent": {
+    "user-xyz": [
+      {
+        "productId": "E904",
+        "viewedAt": "2026-07-26T21:29:08.327Z"
+      },
+      {
+        "productId": "T702",
+        "viewedAt": "2026-07-26T21:23:04.522Z"
+      }
+    ]
+  },
+  "browsingHistory": {
+    "user-xyz": [
+      {
+        "productId": "E904",
+        "viewedAt": "2026-07-26T21:29:08.327Z"
+      },
+      {
+        "productId": "T702",
+        "viewedAt": "2026-07-26T21:23:04.522Z"
+      }
+    ]
+  },
+  "carts": {
+    "guest": {
+      "version": 2,
+      "active": [
+        {
+          "productId": "H501",
+          "quantity": 1,
+          "priceAtAdd": 12995
+        }
+      ],
+      "saved": []
+    },
+    "user-xyz": {
+      "version": 5,
+      "active": [],
+      "saved": []
+    }
+  },
+  "transactions": [
+    {
+      "id": "78cc63a0-5d6a-409d-9d00-26c8235f47b2",
+      "invoiceId": "INV-1785100026670",
+      "idempotencyKey": "f4849d15-3b27-4d45-a7f2-341642284c9f",
+      "userId": "user-xyz",
+      "paymentMode": "UPI",
+      "amount": 599,
+      "status": "Paid",
+      "createdAt": "2026-07-26T21:07:06.670Z"
+    }
+  ],
+  "audit": [
+    {
+      "id": "fe051424-414c-408f-8398-782a6cf77632",
+      "transactionId": "78cc63a0-5d6a-409d-9d00-26c8235f47b2",
+      "event": "created",
+      "at": "2026-07-26T21:07:06.670Z"
+    }
+  ],
+  "notificationTokens": {
+    "user-xyz": []
+  },
+  "notificationQueue": [
+    {
+      "id": "79813ee3-6c3d-4591-845f-e73816a456d9",
+      "userId": "guest",
+      "kind": "cart-abandonment",
+      "message": "You left something useful in your Aurevia bag.",
+      "attempts": 0,
+      "status": "queued",
+      "scheduledFor": "2026-07-26T21:31:40.935Z"
+    },
+    {
+      "id": "a2d885cc-5883-410d-9e98-0bd644340746",
+      "userId": "user-xyz",
+      "kind": "cart-abandonment",
+      "message": "You left something useful in your Aurevia bag.",
+      "attempts": 0,
+      "status": "queued",
+      "scheduledFor": "2026-07-26T21:34:30.253Z"
+    },
+    {
+      "id": "f7ec594c-1145-43a6-acc7-63ef07d6299b",
+      "userId": "user-xyz",
+      "message": "Order INV-1785100026670 confirmed",
+      "attempts": 1,
+      "status": "queued",
+      "lastError": "no_valid_device_token",
+      "nextAttemptAt": "2026-07-26T21:09:06.682Z",
+      "scheduledFor": "2026-07-26T21:09:06.682Z"
+    }
+  ],
+  "priceAlerts": {},
+  "users": {
+    "user-xyz": {
+      "userId": "user-xyz",
+      "name": "xyz",
+      "phone": "9999995667",
+      "gender": "Woman",
+      "tier": "Luxe",
+      "skin": "Oily",
+      "interests": [
+        "Traditional",
+        "Electronics",
+        "Shoes"
+      ],
+      "updatedAt": "2026-07-26T21:27:39.914Z"
+    }
+  },
+  "wishlists": {
+    "user-xyz": [
+      "E904"
+    ]
+  },
+  "webhookEvents": {},
+  "notificationRate": {}
+}
