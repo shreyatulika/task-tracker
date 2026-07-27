@@ -1,11 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sprint Task Tracker</title>
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Aurevia — Skin & Tech Intelligence</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/aurevia.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand signature" href="#" data-view="hub"><img src="/images/aurevia-wordmark.png" alt="Buy with evidence, not guesswork"></a>
+    <nav>
+      <button data-view="hub" class="active">INTELLIGENCE</button>
+      <button data-view="shop">SHOP</button>
+      <button data-view="recent">RECENT</button>
+      <button data-view="cart">BAG <i id="bagCount">0</i></button>
+      <button data-view="orders">ORDERS</button>
+      <button data-view="recommendations">FOR YOU</button>
+    </nav>
+    <div class="tools">
+      <label class="search"><span>⌕</span><input id="searchInput" placeholder="Search skin concern, ingredient or gadget"></label>
+      <button id="profileButton" title="Login or edit profile">LOGIN</button>
+      <button id="themeButton">☾</button>
+      <button id="notificationButton">🔔</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hub" class="view active">
+      <div class="hero market-hero">
+        <div><small>AUREVIA PERSONAL COMMERCE</small><h1>Buy with evidence, not guesswork.</h1><p>Discover Traditional and Western fashion, electronics, shoes, bags and more—ranked for your interests, gender and budget preference.</p><button id="diagnosticButton">BUILD MY SHOPPING PROFILE →</button></div>
+      </div>
+      <div class="pulse" id="pulse"></div>
+      <section class="dna">
+        <div><small>USER-CONTROLLED PERSONALIZATION</small><h2>Your Shopping DNA</h2><p>Traditional, Western, Electronics, Shoes, Bags and value preferences shape recommendations—always editable by you.</p></div>
+        <div id="dnaOptions"></div>
+      </section>
+      <div class="heading"><div><small>TRANSPARENT PERSONALIZATION</small><h2>Your intelligent edit</h2></div></div>
+      <div class="product-grid" id="dnaProducts"></div>
+    </section>
+
+    <section id="shop" class="view">
+      <div class="sale-hero"><div><small>SKINCARE + NEXT-GEN TECH</small><h1>Buy with evidence, not guesswork</h1><p>Ingredient-aware skincare and useful new gadgets, with advances and trade-offs explained.</p></div><strong>LIVE<br><b>PRICE</b><br>DROPS</strong></div>
+      <div class="benefits"><span>✓ ORIGINAL PRODUCTS</span><span>↻ EASY RETURNS</span><span>▣ SECURE PAYMENTS</span><span>✦ EXPLAINABLE AI</span></div>
+      <div class="luxury-switch"><button data-tier="All" class="active">ALL EDITS</button><button data-tier="Luxe">LUXE</button><button data-tier="Everyday">EVERYDAY VALUE</button></div>
+      <div class="heading"><div><small>EXPLORE AUREVIA</small><h2>Matched for real needs</h2></div><div class="brand-picker"><label for="brandFilter">Brand</label><select id="brandFilter"><option value="All">All brands</option></select><span id="resultCount"></span></div></div>
+      <div class="categories" id="categories"></div>
+      <div id="activeSearch" class="active-search hidden"></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section id="recent" class="view panel"><div class="heading"><div><small>JOURNEY SYNC</small><h2>Recently viewed</h2><p>Duplicate-free, timestamp ordered and limited to 20 products.</p></div><span class="healthy">● Cross-device sync active</span></div><div id="recentList"></div></section>
+    <section id="cart" class="view"><div class="guard"><b>Cart Guard active</b><span id="guardText"></span></div><div class="columns"><section class="panel"><div class="heading"><h2>Shopping Bag</h2><b id="cartTotal"></b></div><div id="activeCart"></div><button class="checkout" id="checkoutButton">SECURE CHECKOUT</button></section><section class="panel"><div class="heading"><h2>Save for Later</h2></div><div id="savedCart"></div></section></div></section>
+    <section id="orders" class="view panel"><div class="heading"><div><small>TRUST LEDGER</small><h2>My Transactions</h2><p>Server-filtered, audited payments with secure receipts.</p></div><a id="csvDownload" class="button" href="#">DOWNLOAD CSV</a></div><div class="transaction-tools"><select id="paymentFilter"><option value="">All payments</option><option>UPI</option><option>Card</option><option>Cash on Delivery</option></select><select id="orderSort"><option value="desc">Newest first</option><option value="asc">Oldest first</option></select></div><div id="orderList"></div></section>
+    <section id="recommendations" class="view"><div class="strategy" id="strategy"></div><div class="product-grid" id="recommendationGrid"></div></section>
+  </main>
+
+  <div id="toast"></div>
+  <div id="compareDock" class="compare-dock hidden"></div>
+  <div id="modal" class="overlay hidden"></div>
+  <script src="/theme.js"></script>
+  <script src="/app.js"></script>
+</body>
 </html>

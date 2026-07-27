@@ -1,0 +1,9 @@
+AUREVIA - ONE CLICK START
+
+1. Extract the ZIP.
+2. Double-click START_AUREVIA.bat.
+3. The website opens at http://localhost:5050
+
+No Docker. No npm install. No second terminal.
+
+To stop: close the black terminal window.
