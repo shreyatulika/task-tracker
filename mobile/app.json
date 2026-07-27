@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Aurevia",
+    "slug": "aurevia-evidence-commerce",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "scheme": "aurevia",
+    "android": {
+      "package": "com.shreyatulika.aurevia",
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.shreyatulika.aurevia",
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#D93667",
+          "defaultChannel": "orders"
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": "http://localhost:5050/api"
+    }
+  }
+}

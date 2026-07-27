@@ -1,0 +1,16 @@
+{
+  "name": "aurevia-intelligent-marketplace",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "node server/server.js",
+    "test": "node tests/smoke-test.js && node tests/six-requirements-test.js",
+    "test:scale": "node tests/scale-test.js",
+    "test:all": "npm test && npm run test:scale && npm --prefix mobile test",
+    "mobile": "npm --prefix mobile start"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

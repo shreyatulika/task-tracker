@@ -1,0 +1,20 @@
+services:
+  aurevia-api:
+    build: .
+    container_name: aurevia-api
+    restart: unless-stopped
+    ports:
+      - "5050:5050"
+    environment:
+      PORT: "5050"
+      TOKEN_ENCRYPTION_KEY: "${TOKEN_ENCRYPTION_KEY:-development-only-change-before-deploying}"
+      WEBHOOK_SECRET: "${WEBHOOK_SECRET:-aurevia-webhook-development-secret}"
+      EXPO_PUSH_ENABLED: "${EXPO_PUSH_ENABLED:-false}"
+      NOTIFICATION_WORKER_MS: "${NOTIFICATION_WORKER_MS:-60000}"
+    volumes:
+      - ./server/data.json:/app/server/data.json
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:5050/api/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

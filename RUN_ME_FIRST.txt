@@ -1,0 +1,16 @@
+AUREVIA EXPO / REACT NATIVE - START HERE
+
+1. Extract the ZIP.
+2. Double-click START_REACT_NATIVE.bat.
+3. Wait for Expo to start.
+4. Press W to run the React Native app in your browser.
+
+The first run installs the mobile dependencies automatically.
+Keep both terminal windows open.
+
+To run all assessment tests:
+Open the project root in VS Code and run:
+npm run test:all
+
+START_AUREVIA.bat opens the lightweight browser demonstration only.
+START_REACT_NATIVE.bat opens the required Expo/React Native implementation.

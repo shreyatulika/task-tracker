@@ -1,0 +1,678 @@
+{
+  "recent": {
+    "test-user": [
+      {
+        "productId": "S101",
+        "viewedAt": "2026-07-27T09:09:19.478Z"
+      }
+    ],
+    "guest-1785135691752": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T07:01:55.752Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T07:01:54.752Z"
+      }
+    ],
+    "user-tester-1785135691752": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T07:01:55.752Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T07:01:54.752Z"
+      }
+    ],
+    "guest-1785143192158": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T09:06:56.158Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T09:06:55.158Z"
+      }
+    ],
+    "user-tester-1785143192158": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T09:06:56.158Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T09:06:55.158Z"
+      }
+    ],
+    "guest-1785143360239": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T09:09:44.240Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T09:09:43.240Z"
+      }
+    ],
+    "user-tester-1785143360239": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T09:09:44.240Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T09:09:43.240Z"
+      }
+    ],
+    "user-xyz": [
+      {
+        "productId": "G207",
+        "viewedAt": "2026-07-27T10:55:59.865Z"
+      },
+      {
+        "productId": "S102",
+        "viewedAt": "2026-07-27T10:48:06.596Z"
+      },
+      {
+        "productId": "E904",
+        "viewedAt": "2026-07-26T21:29:08.327Z"
+      },
+      {
+        "productId": "T702",
+        "viewedAt": "2026-07-26T21:23:04.522Z"
+      }
+    ]
+  },
+  "browsingHistory": {
+    "test-user": [
+      {
+        "productId": "S101",
+        "viewedAt": "2026-07-27T09:09:19.478Z"
+      }
+    ],
+    "guest-1785135691752": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T07:01:55.752Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T07:01:54.752Z"
+      }
+    ],
+    "user-tester-1785135691752": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T07:01:55.752Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T07:01:54.752Z"
+      }
+    ],
+    "guest-1785143192158": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T09:06:56.158Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T09:06:55.158Z"
+      }
+    ],
+    "user-tester-1785143192158": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T09:06:56.158Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T09:06:55.158Z"
+      }
+    ],
+    "guest-1785143360239": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T09:09:44.240Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T09:09:43.240Z"
+      }
+    ],
+    "user-tester-1785143360239": [
+      {
+        "productId": "E901",
+        "viewedAt": "2026-07-27T09:09:44.240Z"
+      },
+      {
+        "productId": "T701",
+        "viewedAt": "2026-07-27T09:09:43.240Z"
+      }
+    ],
+    "user-xyz": [
+      {
+        "productId": "G207",
+        "viewedAt": "2026-07-27T10:55:59.865Z"
+      },
+      {
+        "productId": "S102",
+        "viewedAt": "2026-07-27T10:48:06.596Z"
+      },
+      {
+        "productId": "E904",
+        "viewedAt": "2026-07-26T21:29:08.327Z"
+      },
+      {
+        "productId": "T702",
+        "viewedAt": "2026-07-26T21:23:04.522Z"
+      }
+    ]
+  },
+  "carts": {
+    "test-user": {
+      "version": 7,
+      "active": [],
+      "saved": []
+    },
+    "user-tester-1785135691752": {
+      "version": 4,
+      "active": [],
+      "saved": [
+        {
+          "productId": "T701",
+          "quantity": 1,
+          "priceAtAdd": 2999
+        }
+      ]
+    },
+    "user-tester-1785143192158": {
+      "version": 4,
+      "active": [],
+      "saved": [
+        {
+          "productId": "T701",
+          "quantity": 1,
+          "priceAtAdd": 2999
+        }
+      ]
+    },
+    "user-tester-1785143360239": {
+      "version": 4,
+      "active": [],
+      "saved": [
+        {
+          "productId": "T701",
+          "quantity": 1,
+          "priceAtAdd": 2999
+        }
+      ]
+    },
+    "user-xyz": {
+      "version": 8,
+      "active": [
+        {
+          "productId": "F403",
+          "quantity": 1,
+          "priceAtAdd": 1499
+        }
+      ],
+      "saved": [
+        {
+          "productId": "E908",
+          "quantity": 1,
+          "priceAtAdd": 5999
+        }
+      ]
+    }
+  },
+  "transactions": [
+    {
+      "id": "05f304f4-7e99-4fab-b972-0c75cf05ce02",
+      "invoiceId": "INV-1785149584446-67B4",
+      "idempotencyKey": "e648abfc-75e0-4366-a633-ce2070850983",
+      "userId": "user-xyz",
+      "paymentMode": "Card",
+      "subtotal": 1799,
+      "discount": 0,
+      "couponCode": "",
+      "amount": 1799,
+      "status": "Paid",
+      "createdAt": "2026-07-27T10:53:04.446Z"
+    },
+    {
+      "id": "16975e66-6c99-4819-b23f-8a37fe7af763",
+      "invoiceId": "INV-1785148760270-31E7",
+      "idempotencyKey": "03f1bd8f-cfe7-4b3a-8a8d-ecea55502c03",
+      "userId": "user-xyz",
+      "paymentMode": "UPI",
+      "subtotal": 699,
+      "discount": 0,
+      "couponCode": "",
+      "amount": 699,
+      "status": "Paid",
+      "createdAt": "2026-07-27T10:39:20.270Z"
+    },
+    {
+      "id": "ef995df7-b0cc-4b2c-bae8-8de90ec06f6f",
+      "invoiceId": "INV-1785143360324",
+      "idempotencyKey": "checkout-1785143360239",
+      "userId": "user-tester-1785143360239",
+      "paymentMode": "UPI",
+      "subtotal": 28999,
+      "discount": 0,
+      "couponCode": "",
+      "amount": 28999,
+      "status": "Refunded",
+      "createdAt": "2026-07-27T09:09:20.324Z",
+      "updatedAt": "2026-07-27T09:09:20.329Z"
+    },
+    {
+      "id": "7c44ff61-19f5-4ee4-9889-4c666197ba18",
+      "invoiceId": "INV-1785143359506",
+      "idempotencyKey": "smoke-1785143359500",
+      "userId": "test-user",
+      "paymentMode": "UPI",
+      "subtotal": 649,
+      "discount": 0,
+      "couponCode": "",
+      "amount": 649,
+      "status": "Paid",
+      "createdAt": "2026-07-27T09:09:19.506Z"
+    },
+    {
+      "id": "9a8b702c-7d25-44f4-81be-e64685d69624",
+      "invoiceId": "INV-1785143192201",
+      "idempotencyKey": "checkout-1785143192158",
+      "userId": "user-tester-1785143192158",
+      "paymentMode": "UPI",
+      "subtotal": 28999,
+      "discount": 0,
+      "couponCode": "",
+      "amount": 28999,
+      "status": "Refunded",
+      "createdAt": "2026-07-27T09:06:32.201Z",
+      "updatedAt": "2026-07-27T09:06:32.204Z"
+    },
+    {
+      "id": "a57e7a26-f159-469c-bf12-4def646cf2e9",
+      "invoiceId": "INV-1785143191482",
+      "idempotencyKey": "smoke-1785143191481",
+      "userId": "test-user",
+      "paymentMode": "UPI",
+      "subtotal": 649,
+      "discount": 0,
+      "couponCode": "",
+      "amount": 649,
+      "status": "Paid",
+      "createdAt": "2026-07-27T09:06:31.483Z"
+    },
+    {
+      "id": "6719bc9e-b1fc-4006-9e4f-a0c945131c46",
+      "invoiceId": "INV-1785135691810",
+      "idempotencyKey": "checkout-1785135691752",
+      "userId": "user-tester-1785135691752",
+      "paymentMode": "UPI",
+      "subtotal": 28999,
+      "discount": 0,
+      "couponCode": "",
+      "amount": 28999,
+      "status": "Refunded",
+      "createdAt": "2026-07-27T07:01:31.810Z",
+      "updatedAt": "2026-07-27T07:01:31.813Z"
+    },
+    {
+      "id": "db38c1d6-0fb8-4c3c-8903-4f30af898ca6",
+      "invoiceId": "INV-1785135691016",
+      "idempotencyKey": "smoke-1785135691015",
+      "userId": "test-user",
+      "paymentMode": "UPI",
+      "subtotal": 649,
+      "discount": 0,
+      "couponCode": "",
+      "amount": 649,
+      "status": "Paid",
+      "createdAt": "2026-07-27T07:01:31.016Z"
+    }
+  ],
+  "audit": [
+    {
+      "id": "3407ad61-3ade-426f-8672-d9a79a53c21e",
+      "transactionId": "05f304f4-7e99-4fab-b972-0c75cf05ce02",
+      "event": "created",
+      "at": "2026-07-27T10:53:04.446Z"
+    },
+    {
+      "id": "194af8f0-9e42-4617-8d6a-c2bdc2215ce3",
+      "transactionId": "16975e66-6c99-4819-b23f-8a37fe7af763",
+      "event": "created",
+      "at": "2026-07-27T10:39:20.270Z"
+    },
+    {
+      "id": "71afc487-7d99-4b87-9fc8-65ada5c40caf",
+      "transactionId": "ef995df7-b0cc-4b2c-bae8-8de90ec06f6f",
+      "event": "refund",
+      "eventId": "refund-1785143360239",
+      "at": "2026-07-27T09:09:20.329Z"
+    },
+    {
+      "id": "42948ea1-916c-4b81-9cd1-01cca6f3fa2e",
+      "transactionId": "ef995df7-b0cc-4b2c-bae8-8de90ec06f6f",
+      "event": "created",
+      "at": "2026-07-27T09:09:20.324Z"
+    },
+    {
+      "id": "9e06b3ba-5d6f-4c2e-a1e1-ced18a4938ff",
+      "transactionId": "7c44ff61-19f5-4ee4-9889-4c666197ba18",
+      "event": "created",
+      "at": "2026-07-27T09:09:19.506Z"
+    },
+    {
+      "id": "f1dc5750-2ed1-478e-8a36-362046339262",
+      "transactionId": "9a8b702c-7d25-44f4-81be-e64685d69624",
+      "event": "refund",
+      "eventId": "refund-1785143192158",
+      "at": "2026-07-27T09:06:32.204Z"
+    },
+    {
+      "id": "74aee099-5f74-4ba8-a43e-2b1d4147ee5d",
+      "transactionId": "9a8b702c-7d25-44f4-81be-e64685d69624",
+      "event": "created",
+      "at": "2026-07-27T09:06:32.201Z"
+    },
+    {
+      "id": "8b1fcd32-7101-4d8b-b5e9-71a6726497dd",
+      "transactionId": "a57e7a26-f159-469c-bf12-4def646cf2e9",
+      "event": "created",
+      "at": "2026-07-27T09:06:31.483Z"
+    },
+    {
+      "id": "a8a3c7bb-adf9-4a44-a426-78a2a142b309",
+      "transactionId": "6719bc9e-b1fc-4006-9e4f-a0c945131c46",
+      "event": "refund",
+      "eventId": "refund-1785135691752",
+      "at": "2026-07-27T07:01:31.813Z"
+    },
+    {
+      "id": "54b69a99-855f-4a4d-bc1c-8326148e9c98",
+      "transactionId": "6719bc9e-b1fc-4006-9e4f-a0c945131c46",
+      "event": "created",
+      "at": "2026-07-27T07:01:31.810Z"
+    },
+    {
+      "id": "afdfcc9f-7eb7-414d-8bf5-6ba1118e16d0",
+      "transactionId": "db38c1d6-0fb8-4c3c-8903-4f30af898ca6",
+      "event": "created",
+      "at": "2026-07-27T07:01:31.016Z"
+    }
+  ],
+  "notificationTokens": {
+    "user-tester-1785135691752": [
+      "web-valid-1785135691752"
+    ],
+    "test-user": [],
+    "user-tester-1785143192158": [
+      "web-valid-1785143192158"
+    ],
+    "user-tester-1785143360239": [
+      "web-valid-1785143360239"
+    ],
+    "user-xyz": [
+      "enc:v1:oYWH9zP7SzjQjpoh:Rd4Ho1CpgTQ0Hel2CJeaXw:zezEvu9w-MJVXNPZGFsW71I38YZsAxIupm4Fkma69HjbR1jgUmTCjg"
+    ]
+  },
+  "notificationQueue": [
+    {
+      "id": "ad4fdbae-81ea-4ec4-bd5a-6af8338f46b1",
+      "userId": "test-user",
+      "kind": "cart-abandonment",
+      "message": "You left something useful in your Aurevia bag.",
+      "attempts": 5,
+      "status": "failed",
+      "scheduledFor": "2026-07-27T11:32:30.121Z",
+      "lastError": "no_valid_device_token",
+      "nextAttemptAt": "2026-07-27T09:13:20.347Z"
+    },
+    {
+      "id": "6ecf8076-1be9-44fa-b177-a8ad09c10d73",
+      "userId": "test-user",
+      "message": "Order INV-1785135691016 confirmed",
+      "attempts": 5,
+      "status": "failed",
+      "lastError": "no_valid_device_token",
+      "nextAttemptAt": "2026-07-27T09:10:32.210Z",
+      "scheduledFor": "2026-07-27T11:32:30.121Z"
+    },
+    {
+      "id": "796f8ea0-81d0-495f-92ce-fd74483a34e4",
+      "userId": "user-tester-1785135691752",
+      "kind": "cart-abandonment",
+      "message": "You left something useful in your Aurevia bag.",
+      "attempts": 1,
+      "status": "delivered",
+      "scheduledFor": "2026-07-27T07:31:31.803Z",
+      "deliveredAt": "2026-07-27T09:06:32.210Z"
+    },
+    {
+      "id": "1d8fb727-38fe-46e7-9bc6-e39a4b586d42",
+      "userId": "user-tester-1785135691752",
+      "message": "Order INV-1785135691810 confirmed",
+      "attempts": 1,
+      "status": "delivered",
+      "deliveredAt": "2026-07-27T07:01:31.821Z"
+    },
+    {
+      "id": "4b720e9d-97e9-45af-9980-d8fbdc1c5efd",
+      "userId": "test-user",
+      "message": "Order INV-1785143191482 confirmed",
+      "attempts": 5,
+      "status": "failed",
+      "lastError": "no_valid_device_token",
+      "nextAttemptAt": "2026-07-27T09:13:20.347Z",
+      "scheduledFor": "2026-07-27T11:32:30.121Z"
+    },
+    {
+      "id": "3cc98120-24b5-4613-8438-0fc2fc2bd19f",
+      "userId": "user-tester-1785143192158",
+      "kind": "cart-abandonment",
+      "message": "You left something useful in your Aurevia bag.",
+      "attempts": 1,
+      "status": "delivered",
+      "scheduledFor": "2026-07-27T09:36:32.195Z",
+      "deliveryMode": "verified-dry-run",
+      "deliveredAt": "2026-07-27T10:36:29.923Z"
+    },
+    {
+      "id": "7b8c398b-e6a9-45b9-a06a-dba9776fd96b",
+      "userId": "user-tester-1785143192158",
+      "message": "Order INV-1785143192201 confirmed",
+      "attempts": 1,
+      "status": "delivered",
+      "deliveredAt": "2026-07-27T09:06:32.210Z"
+    },
+    {
+      "id": "15d00e2c-a961-46a2-8a87-e28097b561d9",
+      "userId": "test-user",
+      "message": "Order INV-1785143359506 confirmed",
+      "attempts": 4,
+      "status": "queued",
+      "lastError": "no_valid_device_token",
+      "nextAttemptAt": "2026-07-27T09:11:20.347Z",
+      "scheduledFor": "2026-07-27T11:04:30.025Z"
+    },
+    {
+      "id": "d115ea01-9092-4917-94c2-f1b413d7c216",
+      "userId": "user-tester-1785143360239",
+      "kind": "cart-abandonment",
+      "message": "You left something useful in your Aurevia bag.",
+      "attempts": 1,
+      "status": "delivered",
+      "scheduledFor": "2026-07-27T09:39:20.292Z",
+      "deliveryMode": "verified-dry-run",
+      "deliveredAt": "2026-07-27T10:36:29.923Z"
+    },
+    {
+      "id": "098cf01a-713a-4e52-b01e-6642f21d346b",
+      "userId": "user-tester-1785143360239",
+      "message": "Order INV-1785143360324 confirmed",
+      "attempts": 1,
+      "status": "delivered",
+      "deliveredAt": "2026-07-27T09:09:20.348Z"
+    },
+    {
+      "id": "c14af987-635f-4a15-b12d-a3e55e3fffa2",
+      "userId": "user-xyz",
+      "kind": "cart-abandonment",
+      "message": "You left something useful in your Aurevia bag.",
+      "attempts": 0,
+      "status": "queued",
+      "scheduledFor": "2026-07-27T11:08:22.586Z"
+    },
+    {
+      "id": "24f8bb13-287d-463e-8041-03d1e01ad915",
+      "userId": "user-xyz",
+      "kind": "order-update",
+      "message": "Order INV-1785148760270-31E7 confirmed",
+      "attempts": 4,
+      "status": "queued",
+      "lastError": "no_valid_device_token",
+      "scheduledFor": "2026-07-27T11:09:30.079Z"
+    },
+    {
+      "id": "529f3c81-ca9b-42b6-b47e-f4af931cfb80",
+      "userId": "user-xyz",
+      "kind": "order-update",
+      "message": "Order INV-1785149584446-67B4 confirmed",
+      "attempts": 2,
+      "status": "delivered",
+      "scheduledFor": "2026-07-27T10:55:04.453Z",
+      "deliveryMode": "verified-dry-run",
+      "deliveredAt": "2026-07-27T10:55:30.095Z"
+    }
+  ],
+  "priceAlerts": {
+    "test-user": [
+      {
+        "productId": "G201",
+        "targetPrice": 5000,
+        "createdAt": "2026-07-27T09:09:19.519Z"
+      }
+    ]
+  },
+  "users": {
+    "user-tester-1785135691752": {
+      "userId": "user-tester-1785135691752",
+      "name": "Tester 1785135691752",
+      "phone": "9876543210",
+      "gender": "Woman",
+      "tier": "Luxe",
+      "skin": "Combination",
+      "interests": [
+        "Traditional",
+        "Electronics"
+      ],
+      "updatedAt": "2026-07-27T07:01:31.792Z"
+    },
+    "user-tester-1785143192158": {
+      "userId": "user-tester-1785143192158",
+      "name": "Tester 1785143192158",
+      "phone": "9876543210",
+      "gender": "Woman",
+      "tier": "Luxe",
+      "skin": "Combination",
+      "interests": [
+        "Traditional",
+        "Electronics"
+      ],
+      "updatedAt": "2026-07-27T09:06:32.186Z"
+    },
+    "user-tester-1785143360239": {
+      "userId": "user-tester-1785143360239",
+      "name": "Tester 1785143360239",
+      "phone": "9876543210",
+      "gender": "Woman",
+      "tier": "Luxe",
+      "skin": "Combination",
+      "interests": [
+        "Traditional",
+        "Electronics"
+      ],
+      "updatedAt": "2026-07-27T09:09:20.277Z"
+    }
+  },
+  "wishlists": {
+    "user-tester-1785135691752": [
+      "H505"
+    ],
+    "user-tester-1785143192158": [
+      "H505"
+    ],
+    "user-tester-1785143360239": [
+      "H505"
+    ]
+  },
+  "webhookEvents": {
+    "refund-1785135691752": {
+      "id": "6719bc9e-b1fc-4006-9e4f-a0c945131c46",
+      "invoiceId": "INV-1785135691810",
+      "idempotencyKey": "checkout-1785135691752",
+      "userId": "user-tester-1785135691752",
+      "paymentMode": "UPI",
+      "subtotal": 28999,
+      "discount": 0,
+      "couponCode": "",
+      "amount": 28999,
+      "status": "Refunded",
+      "createdAt": "2026-07-27T07:01:31.810Z",
+      "updatedAt": "2026-07-27T07:01:31.813Z"
+    },
+    "refund-1785143192158": {
+      "id": "9a8b702c-7d25-44f4-81be-e64685d69624",
+      "invoiceId": "INV-1785143192201",
+      "idempotencyKey": "checkout-1785143192158",
+      "userId": "user-tester-1785143192158",
+      "paymentMode": "UPI",
+      "subtotal": 28999,
+      "discount": 0,
+      "couponCode": "",
+      "amount": 28999,
+      "status": "Refunded",
+      "createdAt": "2026-07-27T09:06:32.201Z",
+      "updatedAt": "2026-07-27T09:06:32.204Z"
+    },
+    "refund-1785143360239": {
+      "id": "ef995df7-b0cc-4b2c-bae8-8de90ec06f6f",
+      "invoiceId": "INV-1785143360324",
+      "idempotencyKey": "checkout-1785143360239",
+      "userId": "user-tester-1785143360239",
+      "paymentMode": "UPI",
+      "subtotal": 28999,
+      "discount": 0,
+      "couponCode": "",
+      "amount": 28999,
+      "status": "Refunded",
+      "createdAt": "2026-07-27T09:09:20.324Z",
+      "updatedAt": "2026-07-27T09:09:20.329Z"
+    }
+  },
+  "notificationRate": {
+    "user-tester-1785135691752": {
+      "startedAt": 1785143192210,
+      "count": 1
+    },
+    "user-tester-1785143192158": {
+      "startedAt": 1785148589922,
+      "count": 1
+    },
+    "user-tester-1785143360239": {
+      "startedAt": 1785148589922,
+      "count": 1
+    },
+    "user-xyz": {
+      "startedAt": 1785149730094,
+      "count": 1
+    }
+  }
+}
